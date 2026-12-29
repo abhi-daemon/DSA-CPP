@@ -3,7 +3,7 @@
 
 #compiled programs
 build/
-
+.vscode/
 # Compiled Object files
 *.slo
 *.lo
@@ -70,3 +70,5 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+.DS_Store/
+*.DS_Store
